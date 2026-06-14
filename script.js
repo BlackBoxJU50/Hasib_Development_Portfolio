@@ -13,17 +13,21 @@ document.addEventListener('DOMContentLoaded', () => {
     const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
 
     if (savedTheme) {
-        body.className = savedTheme;
+        body.classList.remove('light-theme', 'dark-theme');
+        body.classList.add(savedTheme);
     } else {
-        body.className = prefersDark ? 'dark-theme' : 'light-theme';
+        body.classList.remove('light-theme', 'dark-theme');
+        body.classList.add(prefersDark ? 'dark-theme' : 'light-theme');
     }
 
     themeToggleBtn.addEventListener('click', () => {
         if (body.classList.contains('dark-theme')) {
-            body.classList.replace('dark-theme', 'light-theme');
+            body.classList.remove('dark-theme');
+            body.classList.add('light-theme');
             localStorage.setItem('theme', 'light-theme');
         } else {
-            body.classList.replace('light-theme', 'dark-theme');
+            body.classList.remove('light-theme');
+            body.classList.add('dark-theme');
             localStorage.setItem('theme', 'dark-theme');
         }
     });
@@ -78,39 +82,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     window.addEventListener('scroll', scrollActive);
 
-    /* ==================== PROJECTS FILTER ==================== */
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    const projectCards = document.querySelectorAll('.project-card');
-
-    filterButtons.forEach(button => {
-        button.addEventListener('click', () => {
-            // Remove active class from all buttons
-            filterButtons.forEach(btn => btn.classList.remove('active'));
-            button.classList.add('active');
-
-            const filterValue = button.getAttribute('data-filter');
-
-            projectCards.forEach(card => {
-                const category = card.getAttribute('data-category');
-                
-                // Add fade-out transition effect
-                card.style.opacity = '0';
-                card.style.transform = 'scale(0.95)';
-                
-                setTimeout(() => {
-                    if (filterValue === 'all' || category === filterValue) {
-                        card.style.display = 'flex';
-                        setTimeout(() => {
-                            card.style.opacity = '1';
-                            card.style.transform = 'scale(1)';
-                        }, 50);
-                    } else {
-                        card.style.display = 'none';
-                    }
-                }, 200);
-            });
-        });
-    });
+    /* ==================== PROJECT SECTION ==================== */
+    // Filter removed as projects are split into separate sections.
 
     /* ==================== CONTACT FORM AJAX FOR NETLIFY ==================== */
     const contactForm = document.getElementById('contact-form');
