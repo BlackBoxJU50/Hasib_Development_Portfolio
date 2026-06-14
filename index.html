@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md. Hasib Ahmed Khan | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Md. Hasib Ahmed Khan, Jr. Software Engineer Intern, CSE student at Jahangirnagar University, specialized in Full-Stack (MERN), Flutter, and AI/ML.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- CSS Style -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="dark-theme">
+    <!-- Navigation Bar -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="nav-logo">Hasib<span>.dev</span></a>
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#voluntary" class="nav-link">Voluntary</a></li>
+                    <li><a href="#achievements" class="nav-link">Awards</a></li>
+                    <li><a href="#contact" class="nav-link nav-btn-contact">Get In Touch</a></li>
+                </ul>
+                <div class="nav-close" id="nav-close">
+                    <i data-lucide="x"></i>
+                </div>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <div class="nav-toggle" id="nav-toggle">
+                    <i data-lucide="menu"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero-container container grid">
+                <div class="hero-content">
+                    <div class="hero-tag">
+                        <span class="pulse-icon"></span>
+                        Open for Opportunities
+                    </div>
+                    <h1 class="hero-title">Md. Hasib Ahmed Khan</h1>
+                    <h2 class="hero-subtitle">Jr. Software Engineer Intern & AI Researcher</h2>
+                    <p class="hero-description">
+                        Computer Science and Engineering student at <strong>Jahangirnagar University</strong> with
+                        industry experience building robust ERP modules using Python & Django. Passionate about MERN
+                        Stack, Flutter development, and Explainable AI (XAI) research.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            Contact Me <i data-lucide="send"></i>
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">
+                            View My Work <i data-lucide="arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://github.com/BlackBoxJU50" target="_blank" class="social-link" title="GitHub">
+                            <i data-lucide="github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/hasib-ahmed-65312a324" target="_blank" class="social-link"
+                            title="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="https://codeforces.com/profile/ahmedhasib2224" target="_blank" class="social-link"
+                            title="Codeforces">
+                            <i data-lucide="code"></i>
+                        </a>
+                        <a href="https://leetcode.com/u/Hasib_Ahmed/" target="_blank" class="social-link"
+                            title="LeetCode">
+                            <i data-lucide="award"></i>
+                        </a>
+                        <a href="https://vjudge.net/user/hasib_30_380" target="_blank" class="social-link"
+                            title="vjudge">
+                            <i data-lucide="external-link"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="hero-img-backdrop"></div>
+                    <div class="hero-img-border">
+                        <img src="avatar.png" alt="Md. Hasib Ahmed Khan" class="hero-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About / Professional Summary Section -->
+        <section class="about section container" id="about">
+            <div class="section-header">
+                <span class="section-subtitle">Biography</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-grid grid">
+                <div class="about-text">
+                    <p class="about-paragraph">
+                        I am currently a 4th-year Computer Science & Engineering student at <strong>Jahangirnagar
+                            University</strong> (CGPA: <strong>3.60/4.00</strong>). I blend academic rigor with
+                        commercial software engineering experience as a Junior Software Engineer Intern at
+                        <strong>Divine IT Ltd.</strong>
+                    </p>
+                    <p class="about-paragraph">
+                        My skill set spans full-stack development using the <strong>MERN</strong> framework, mobile
+                        application development with <strong>Flutter</strong>, and advanced machine learning modeling.
+                        My research portfolio currently explores multilingual Natural Language Processing (NLP),
+                        Explainable AI (XAI), and seismology-related prediction models.
+                    </p>
+                    <div class="about-info-cards grid">
+                        <div class="info-card">
+                            <i data-lucide="graduation-cap" class="card-icon"></i>
+                            <h3>Education</h3>
+                            <p>BSc in CSE (4th Year)</p>
+                            <span>Jahangirnagar University</span>
+                        </div>
+                        <div class="info-card">
+                            <i data-lucide="briefcase" class="card-icon"></i>
+                            <h3>Experience</h3>
+                            <p>Jr. Software Intern</p>
+                            <span>Divine IT Ltd.</span>
+                        </div>
+                        <div class="info-card">
+                            <i data-lucide="star" class="card-icon"></i>
+                            <h3>CGPA</h3>
+                            <p>3.60 / 4.00</p>
+                            <span>Academic Excellence</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="experience section" id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Journey</span>
+                    <h2 class="section-title">Professional Experience</h2>
+                </div>
+                <div class="timeline">
+                    <!-- Experience 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <i data-lucide="briefcase"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">June 2026 -- Present</span>
+                            <h3 class="timeline-role">Jr. Software Engineer Intern</h3>
+                            <h4 class="timeline-company">Divine IT Ltd. <span class="timeline-location">| Dhaka,
+                                    Bangladesh</span></h4>
+                            <ul class="timeline-tasks">
+                                <li>Developing <strong>2+ ERP modules</strong> using <strong>Python & Django
+                                        (MVTS)</strong>; building high-performance <strong>RESTful APIs</strong>, ORM
+                                    schemas, and service layers with <strong>PostgreSQL</strong>.</li>
+                                <li>Collaborating in <strong>Agile sprints</strong> on HR, inventory & workflow ERP
+                                    modules; actively participating in code reviews, integration testing, and producing
+                                    clear SDLC documentation.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Experience 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <i data-lucide="presentation"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Jan 2024 -- Jun 2024</span>
+                            <h3 class="timeline-role">IoT Course Instructor</h3>
+                            <h4 class="timeline-company">JU CSE Programming Community <span class="timeline-location">|
+                                    Jahangirnagar University</span></h4>
+                            <ul class="timeline-tasks">
+                                <li>Delivered a comprehensive <strong>8-session IoT curriculum</strong> covering Arduino
+                                    programming, sensor integration, OLED screens, and cloud control systems to
+                                    <strong>30+ students</strong>.
+                                </li>
+                                <li>Created reusable circuit diagrams, hardware templates, and starter code repositories
+                                    to ease learning friction.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section class="skills section container" id="skills">
+            <div class="section-header">
+                <span class="section-subtitle">My Stack</span>
+                <h2 class="section-title">Technical Skills</h2>
+            </div>
+            <div class="skills-grid grid">
+                <!-- Skill Card 1 -->
+                <div class="skills-card">
+                    <div class="skills-card-header">
+                        <i data-lucide="code-2" class="skill-category-icon"></i>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skills-tags">
+                        <span>JavaScript (ES6+)</span>
+                        <span>Python</span>
+                        <span>Dart</span>
+                        <span>C / C++</span>
+                        <span>Java</span>
+                        <span>HTML5 & CSS3</span>
+                    </div>
+                </div>
+                <!-- Skill Card 2 -->
+                <div class="skills-card">
+                    <div class="skills-card-header">
+                        <i data-lucide="layout" class="skill-category-icon"></i>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skills-tags">
+                        <span>React.js (v19)</span>
+                        <span>Next.js</span>
+                        <span>Tailwind CSS 4</span>
+                        <span>Flutter</span>
+                        <span>Vite 6</span>
+                        <span>Framer Motion</span>
+                    </div>
+                </div>
+                <!-- Skill Card 3 -->
+                <div class="skills-card">
+                    <div class="skills-card-header">
+                        <i data-lucide="server" class="skill-category-icon"></i>
+                        <h3>Backend & APIs</h3>
+                    </div>
+                    <div class="skills-tags">
+                        <span>Node.js</span>
+                        <span>Express.js (v5)</span>
+                        <span>Django Framework</span>
+                        <span>REST API</span>
+                        <span>JWT & OAuth 2.0</span>
+                        <span>Mongoose ODM</span>
+                    </div>
+                </div>
+                <!-- Skill Card 4 -->
+                <div class="skills-card">
+                    <div class="skills-card-header">
+                        <i data-lucide="database" class="skill-category-icon"></i>
+                        <h3>Databases & Arch</h3>
+                    </div>
+                    <div class="skills-tags">
+                        <span>MongoDB</span>
+                        <span>Firebase</span>
+                        <span>PostgreSQL</span>
+                        <span>Google Sheets API</span>
+                        <span>MVTS Pattern</span>
+                        <span>MERN Stack</span>
+                        <span>Serverless CMS</span>
+                    </div>
+                </div>
+                <!-- Skill Card 5 -->
+                <div class="skills-card">
+                    <div class="skills-card-header">
+                        <i data-lucide="cpu" class="skill-category-icon"></i>
+                        <h3>AI / ML / NLP</h3>
+                    </div>
+                    <div class="skills-tags">
+                        <span>PyTorch</span>
+                        <span>HuggingFace Transformers</span>
+                        <span>mBERT</span>
+                        <span>SHAP (XAI)</span>
+                        <span>RAG System</span>
+                        <span>YOLOv8</span>
+                        <span>Pandas & NumPy</span>
+                    </div>
+                </div>
+                <!-- Skill Card 6 -->
+                <div class="skills-card">
+                    <div class="skills-card-header">
+                        <i data-lucide="git-pull-request" class="skill-category-icon"></i>
+                        <h3>Practices</h3>
+                    </div>
+                    <div class="skills-tags">
+                        <span>Agile Methodologies</span>
+                        <span>SDLC Workflows</span>
+                        <span>Git & Version Control</span>
+                        <span>CI/CD (Vercel, Render)</span>
+                        <span>ERP Architecture</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section container" id="projects">
+            <div class="section-header">
+                <span class="section-subtitle">Portfolio</span>
+                <h2 class="section-title">Projects & Research</h2>
+            </div>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="dev">Development</button>
+                <button class="filter-btn" data-filter="research">Research</button>
+            </div>
+            <div class="projects-grid grid">
+                <!-- Project 1: Dev -->
+                <div class="project-card" data-category="dev">
+                    <div class="project-badge">Dev Project</div>
+                    <div class="project-info">
+                        <h3 class="project-title">VoteBondhu</h3>
+                        <p class="project-desc">Top 10 Finalist at GenVote Hackathon 2025. A cross-platform civic
+                            Android/iOS app with voter guides, candidate search, and gamified civic modules. Built in a
+                            fast 48-hour Agile sprint.</p>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>GetX</span>
+                            <span>Firebase</span>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/BlackBoxJU50/VoteBondhu_Mobile_App-Ftutter-GetX-.git"
+                                target="_blank" class="project-link-btn" title="View Source Code">
+                                <i data-lucide="github"></i> Code
+                            </a>
+                            <a href="https://drive.google.com/file/d/1OINGk8GFP0hj_G6dA6nRnvc2JA0yILYF/view?usp=drive_link"
+                                target="_blank" class="project-link-btn" title="View Demo">
+                                <i data-lucide="play-circle"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2: Dev -->
+                <div class="project-card" data-category="dev">
+                    <div class="project-badge">Dev Project</div>
+                    <div class="project-info">
+                        <h3 class="project-title">reSell Mania</h3>
+                        <p class="project-desc">A premium MERN marketplace with secure JWT auth, Cloudinary assets
+                            management, and custom ledger. Highly optimized with a Lighthouse score of 90+ using React
+                            19 and Tailwind CSS 4.</p>
+                        <div class="project-tech">
+                            <span>React 19</span>
+                            <span>MongoDB</span>
+                            <span>Express 5</span>
+                            <span>Node.js</span>
+                            <span>Tailwind 4</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/BlackBoxJU50/reSell-Mania-Managed-Marketplace.git"
+                                target="_blank" class="project-link-btn">
+                                <i data-lucide="github"></i> Code
+                            </a>
+                            <a href="https://resell-mania-bd.onrender.com/" target="_blank" class="project-link-btn">
+                                <i data-lucide="external-link"></i> Live
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3: Dev -->
+                <div class="project-card" data-category="dev">
+                    <div class="project-badge">Dev Project</div>
+                    <div class="project-info">
+                        <h3 class="project-title">Pixel Post AI</h3>
+                        <p class="project-desc">AI-powered social media generation platform that generates real-time
+                            high-quality text and image prompts, packed with a responsive, modern UI design.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>AI API</span>
+                            <span>CSS Grid</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/BlackBoxJU50/PixelPost-Ai" target="_blank"
+                                class="project-link-btn">
+                                <i data-lucide="github"></i> Code
+                            </a>
+                            <a href="https://pixelpost-ai-frontend.onrender.com" target="_blank"
+                                class="project-link-btn">
+                                <i data-lucide="external-link"></i> Live
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 4: Dev -->
+                <div class="project-card" data-category="dev">
+                    <div class="project-badge">Dev Project</div>
+                    <div class="project-info">
+                        <h3 class="project-title">JU CSE Sports Portal</h3>
+                        <p class="project-desc">A sport management portal tailored for the JU CSE department using
+                            Django. Features tournament registration, live event schedules, and team scorecards.</p>
+                        <div class="project-tech">
+                            <span>Django</span>
+                            <span>Python</span>
+                            <span>PostgreSQL</span>
+                            <span>HTML/CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/BlackBoxJU50/Ju-CSE-Sports-Portal-using-Django-.git"
+                                target="_blank" class="project-link-btn">
+                                <i data-lucide="github"></i> Code
+                            </a>
+                            <a href="https://jucsesports.netlify.app/" target="_blank" class="project-link-btn">
+                                <i data-lucide="external-link"></i> Live
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 5: Research -->
+                <div class="project-card" data-category="research">
+                    <div class="project-badge project-badge-research">Research Project</div>
+                    <div class="project-info">
+                        <h3 class="project-title">Civic Sense Classification</h3>
+                        <p class="project-desc">Fine-tuned mBERT on a dataset of 225K multilingual narrative samples
+                            (English, Bangla, Banglish), achieving +18% cross-lingual accuracy over TF-IDF. Integrated
+                            SHAP + Attention Heatmap XAI models.</p>
+                        <div class="project-tech">
+                            <span>mBERT</span>
+                            <span>XAI</span>
+                            <span>RAG</span>
+                            <span>NLP</span>
+                            <span>SHAP</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/BlackBoxJU50/Civic_Sense_Classification_Machine_Learning_project.git"
+                                target="_blank" class="project-link-btn">
+                                <i data-lucide="github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 6: Research -->
+                <div class="project-card" data-category="research">
+                    <div class="project-badge project-badge-research">Research Project</div>
+                    <div class="project-info">
+                        <h3 class="project-title">Spatial Aftershock Prediction</h3>
+                        <p class="project-desc">Physics-informed MLP neural network trained on a 36-year Bengal Basin
+                            seismic dataset (2,762 events). Achieves an AUC of 0.882 and 80.09% validation accuracy,
+                            generating satellite-free heatmaps.</p>
+                        <div class="project-tech">
+                            <span>MLP</span>
+                            <span>Seismology</span>
+                            <span>USGS Data</span>
+                            <span>Python</span>
+                            <span>Pandas</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/BlackBoxJU50/Spatial_Aftershock_Prediction" target="_blank"
+                                class="project-link-btn">
+                                <i data-lucide="github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 7: Research -->
+                <div class="project-card" data-category="research">
+                    <div class="project-badge project-badge-research">Research Project</div>
+                    <div class="project-info">
+                        <h3 class="project-title">BlackBengal Goat Identification</h3>
+                        <p class="project-desc">Computer vision model built using YOLOv8, trained on 2,000+
+                            custom-annotated goat head images from the Savar Goat Development Farm to compute ear ratios
+                            and identify livestock breeds.</p>
+                        <div class="project-tech">
+                            <span>YOLOv8</span>
+                            <span>Computer Vision</span>
+                            <span>PyTorch</span>
+                            <span>Image Augment</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voluntary Work Section -->
+        <section class="voluntary section container" id="voluntary">
+            <div class="section-header">
+                <span class="section-subtitle">Giving Back</span>
+                <h2 class="section-title">Voluntary Work & Leadership</h2>
+            </div>
+            <div class="voluntary-grid grid">
+                <!-- Voluntary Card 1 -->
+                <div class="voluntary-card">
+                    <div class="voluntary-icon-box">
+                        <i data-lucide="users" class="voluntary-icon"></i>
+                    </div>
+                    <h3>NCPC Technical Team</h3>
+                    <p class="voluntary-role">Technical Committee Member</p>
+                    <p class="voluntary-desc">
+                        Supported technical architecture, contest environments, server setups, and automated grading
+                        systems for the National Collegiate Programming Contest (NCPC), facilitating seamless
+                        problem-solving environment for thousands of competitors.
+                    </p>
+                </div>
+                <!-- Voluntary Card 2 -->
+                <div class="voluntary-card">
+                    <div class="voluntary-icon-box">
+                        <i data-lucide="shield-alert" class="voluntary-icon"></i>
+                    </div>
+                    <h3>Flood Rescue Team Lead 2025</h3>
+                    <p class="voluntary-role">Team Coordinator & Logistics Head</p>
+                    <p class="voluntary-desc">
+                        Coordinated local flood relief and boat rescue operations during the severe 2025 flood disaster.
+                        Managed resource distribution pipelines, relief maps, emergency communication systems, and
+                        successfully relocated vulnerable citizens to safety.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Achievements Section -->
+        <section class="achievements section container" id="achievements">
+            <div class="section-header">
+                <span class="section-subtitle">Milestones</span>
+                <h2 class="section-title">Certifications & Achievements</h2>
+            </div>
+            <div class="achievements-grid grid">
+                <!-- Certifications Card -->
+                <div class="achievement-card-box">
+                    <div class="achievement-title-row">
+                        <i data-lucide="award"></i>
+                        <h3>Certifications</h3>
+                    </div>
+                    <ul class="achievement-list">
+                        <li>
+                            <strong>MERN Full Stack Dev</strong>
+                            <span>-- BongoDev</span>
+                        </li>
+                        <li>
+                            <strong>IoT Development Course</strong>
+                            <span>-- EDGE Program</span>
+                        </li>
+                        <li>
+                            <strong>Responsive Web Design</strong>
+                            <span>-- freeCodeCamp</span>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Contest Card -->
+                <div class="achievement-card-box">
+                    <div class="achievement-title-row">
+                        <i data-lucide="trophy"></i>
+                        <h3>Contests & Hackathons</h3>
+                    </div>
+                    <ul class="achievement-list">
+                        <li>
+                            <strong>Finalist -- Top 10 of 50+ Teams</strong>
+                            <span>GenVote Hackathon, Powered by IFES, 2025</span>
+                        </li>
+                        <li>
+                            <strong>Programming Contest Participant</strong>
+                            <span>Brain Battle, Jahangirnagar University</span>
+                        </li>
+                        <li>
+                            <strong>Codeforces & Codechef</strong>
+                            <span>Highest rating -- 1197 (Codechef)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section container" id="contact">
+            <div class="section-header">
+                <span class="section-subtitle">Collaborate</span>
+                <h2 class="section-title">Get In Touch</h2>
+            </div>
+            <div class="contact-wrapper grid">
+                <div class="contact-info">
+                    <h3>Let's talk about your projects</h3>
+                    <p>Have an interesting project, research collaboration, or position? Drop me a message and I'll get
+                        back to you as soon as possible.</p>
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <i data-lucide="mail"></i>
+                            <div>
+                                <span>Email</span>
+                                <a href="mailto:ahmedhasib2224@gmail.com">ahmedhasib2224@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <i data-lucide="phone"></i>
+                            <div>
+                                <span>Phone</span>
+                                <a href="tel:+8801706431932">+880 1706-431932</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <i data-lucide="map-pin"></i>
+                            <div>
+                                <span>Location</span>
+                                <p>Dhaka, Bangladesh</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Contact Form (Netlify Form Configured) -->
+                <form name="contact" method="POST" data-netlify="true" class="contact-form" id="contact-form">
+                    <div class="form-group grid">
+                        <div class="form-input-wrapper">
+                            <label for="name">Name</label>
+                            <input type="text" name="name" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-input-wrapper">
+                            <label for="email">Email</label>
+                            <input type="email" name="email" id="email" required placeholder="john@example.com">
+                        </div>
+                    </div>
+                    <div class="form-input-wrapper">
+                        <label for="subject">Subject</label>
+                        <input type="text" name="subject" id="subject" required placeholder="Project Inquiry">
+                    </div>
+                    <div class="form-input-wrapper">
+                        <label for="message">Message</label>
+                        <textarea name="message" id="message" rows="5" required
+                            placeholder="Write your message here..."></textarea>
+                    </div>
+                    <!-- Netlify Spam Protection -->
+                    <div class="netlify-honeypot" style="display:none">
+                        <label>Don’t fill this out if you're human: <input name="bot-field" /></label>
+                    </div>
+                    <button type="submit" class="btn btn-primary form-submit-btn">
+                        Send Message <i data-lucide="send"></i>
+                    </button>
+                    <div class="form-message" id="form-message"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bottom">
+        <div class="container footer-content grid">
+            <div class="footer-brand">
+                <h3>Hasib<span>.dev</span></h3>
+                <p>Building scalable systems and exploring explainable machine learning models.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#voluntary">Voluntary</a>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 Md. Hasib Ahmed Khan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
